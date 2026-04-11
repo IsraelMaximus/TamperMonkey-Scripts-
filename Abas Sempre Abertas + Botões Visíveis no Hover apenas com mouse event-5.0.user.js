@@ -2,7 +2,7 @@
 // @name         Abas Sempre Abertas + Botões Visíveis no Hover apenas com mouse event
 // @namespace    http://tampermonkey.net/
 // @version      5.0
-// @description  Mantém abas expandidas e mostra botões somente no hover da aba correspondente (UX aprimorado anti falso click).
+// @description  Mantém abas expandidas e mostra botões somente no hover da aba correspondente (UXaprimorado anti falso click).
 // @author       Magma
 // @match        https://staging.retaguarda.app/
 // @grant        GM_addStyle
@@ -38,11 +38,11 @@
         if (!aba || aba.dataset._expandida === 'true') return;
 
         aba.dataset._expandida = 'true';
-        aba.style.transition = 'none';
+         aba.style.transition = 'none';
         aba.style.animation = 'none';
         aba.style.height = 'auto';
         aba.style.opacity = '1';
-        aba.style.visibility = 'visible';
+         aba.style.visibility = 'visible';
         aba.style.maxHeight = 'none';
         aba.style.overflow = 'visible';
     }
