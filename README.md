@@ -4,8 +4,8 @@ Melhoras do Sistema Saurus, nível de usuário.
 Coleção de scripts personalizados para otimizar fluxos, automatizar ações e melhorar a experiência em interfaces web no sistema saurus.
 @match https://staging.retaguarda.app/
 
-Altere para o domínio correto do seu ambiente e em caso de conteiners, modifique o modulo do ambiente que deseja que o código rode
-Exemplo https://staging.retaguarda.app/**seu domínio**/conteiner1/subconteiner1/
+Altere para o domínio correto do seu ambiente e em caso de conteiners, modifique o modulo do ambiente que deseja que o código rode.
+Exemplo: https://staging.retaguarda.app/**seu domínio**/conteiner1/subconteiner1/
 
 Neste caso>>
  
