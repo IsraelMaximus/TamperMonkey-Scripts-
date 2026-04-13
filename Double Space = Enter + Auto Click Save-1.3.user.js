@@ -4,7 +4,11 @@
 // @version      1.3
 // @description  Dois toques rápidos na barra de espaço simulam Enter e clicam automaticamente no botão "Salvar" se ele for focado após o Enter virtua, corrige o erro dos botoes não clicaveis pelo css ruim.
 // @author       Magma
-// @match        https://staging.retaguarda.app/
+// @match      *://staging.retaguarda.app/*
+// Use *:// em vez de https:// porque o framwordk mudam o contexto de execução.
+// Com https:// específico, o script pode até aparecer ativo, mas não funcionar corretamente.
+// O *:// força um modo de injeção
+// O /* no final cobre todos os conteiners e rotas
 
 // @grant        none
 // ==/UserScript==
