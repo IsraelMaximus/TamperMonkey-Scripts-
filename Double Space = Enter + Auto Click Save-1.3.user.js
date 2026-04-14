@@ -5,10 +5,12 @@
 // @description  Dois toques rápidos na barra de espaço simulam Enter e clicam automaticamente no botão "Salvar" se ele for focado após o Enter virtua, corrige o erro dos botoes não clicaveis pelo css ruim.
 // @author       Magma
 // @match      *://staging.retaguarda.app/*
-// Use *:// em vez de https:// porque o framwordk mudam o contexto de execução.
-// Com https:// específico, o script pode até aparecer ativo, mas não funcionar corretamente.
-// O *:// força um modo de injeção
-// O /* no final cobre todos os conteiners e rotas
+// Usa *:// para garantir compatibilidade com diferentes protocolos (http e https),
+// evitando falhas em ambientes onde o protocolo pode variar.
+//Se o código não funcionar, verifique utilizando o match como *:// /* . Caso funcionar em outros matchs, o problema está
+//no match e não na lógica.
+// O /* no final garante que o script seja executado em todas as rotas da aplicação e conteiners
+// o que é essencial para frameworks SPA que mudam o conteúdo dinamicamente sem recarregar a página.
 
 // @grant        none
 // ==/UserScript==
